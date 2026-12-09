@@ -156,8 +156,8 @@ for (const copy of [0, 1, 2]) {
   for (const [label, slug] of films) {
     const tile = element('figure', 'frame');
     const video = element('video');
-    video.src = 'film/' + slug + '.mp4';
-    video.poster = 'film/' + slug + '.webp';
+    video.src = 'film--' + slug + '.mp4';
+    video.poster = 'film--' + slug + '.webp';
     video.preload = 'none';
     video.muted = true;
     video.loop = true;

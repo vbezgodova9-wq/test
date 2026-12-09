@@ -19,7 +19,7 @@ export const graphicCategories = [
         ],
         slides: [
           ['overview', 'Общий вид кейса: все шесть вариаций и итоговый макет'],
-        ].map(([file, alt]) => ({ src: 'projects/graphics/sportswear/' + file + '.webp', alt })),
+        ].map(([file, alt]) => ({ src: 'projects--graphics--sportswear--' + file + '.webp', alt })),
       },
       {
         title: 'Инфографика для Ozon',
@@ -28,7 +28,7 @@ export const graphicCategories = [
         solution: 'Создала динамичную композицию с неоновыми акцентами, объёмной подачей продукта и спортивной атрибутикой. Выстроила визуальную иерархию для быстрого считывания ключевых характеристик товара.',
         outcome: 'Разработана карточка товара с акцентом на технологичность, функциональность и спортивный характер продукта.',
         slides: [
-          { src: 'projects/graphics/ozon/bottle.jpg', alt: 'Карточка спортивной бутылки для Ozon' },
+          { src: 'projects--graphics--ozon--bottle.jpg', alt: 'Карточка спортивной бутылки для Ozon' },
         ],
       },
     ],
@@ -60,14 +60,14 @@ export const graphicCategories = [
         solution: 'Разработала единую визуальную концепцию для пяти направлений производства. Использовала контрастную типографику, динамичные композиции и яркие цветовые акценты. Выстроила визуальную иерархию с фокусом на коммерческое предложение.',
         outcome: 'Шесть рекламных креативов в единой стилистике для контекстной рекламы и социальных сетей.',
         slides: [
-          { src: 'projects/graphics/style-plus/cover.png', alt: 'Вступительный слайд кейса' },
-          { src: 'projects/graphics/style-plus/overview.jpg', alt: 'Обзор рекламных креативов' },
-          { src: 'projects/graphics/style-plus/banner-1.jpg', alt: 'Машинная вышивка на заказ' },
-          { src: 'projects/graphics/style-plus/banner-2.jpg', alt: 'Пошив футболок' },
-          { src: 'projects/graphics/style-plus/banner-3.jpg', alt: 'Пошив толстовок' },
-          { src: 'projects/graphics/style-plus/banner-4.jpg', alt: 'Мерч на заказ' },
-          { src: 'projects/graphics/style-plus/banner-5.jpg', alt: 'Корпоративная одежда — зелёный акцент' },
-          { src: 'projects/graphics/style-plus/banner-6.jpg', alt: 'Корпоративная одежда — оранжевый акцент' },
+          { src: 'projects--graphics--style-plus--cover.png', alt: 'Вступительный слайд кейса' },
+          { src: 'projects--graphics--style-plus--overview.jpg', alt: 'Обзор рекламных креативов' },
+          { src: 'projects--graphics--style-plus--banner-1.jpg', alt: 'Машинная вышивка на заказ' },
+          { src: 'projects--graphics--style-plus--banner-2.jpg', alt: 'Пошив футболок' },
+          { src: 'projects--graphics--style-plus--banner-3.jpg', alt: 'Пошив толстовок' },
+          { src: 'projects--graphics--style-plus--banner-4.jpg', alt: 'Мерч на заказ' },
+          { src: 'projects--graphics--style-plus--banner-5.jpg', alt: 'Корпоративная одежда — зелёный акцент' },
+          { src: 'projects--graphics--style-plus--banner-6.jpg', alt: 'Корпоративная одежда — оранжевый акцент' },
         ],
       },
       {
@@ -79,9 +79,9 @@ export const graphicCategories = [
         solution: 'Разработала две визуальные концепции: «Тёплая женственность» с мягкой палитрой и цветочными акцентами и «Современная свежесть» с минималистичной композицией и воздушной графикой.',
         outcome: 'Обе концепции получили положительную обратную связь от клиента. В качестве основного рекламного креатива выбран вариант «Тёплая женственность».',
         slides: [
-          { src: 'projects/graphics/psychologist/cover.png', alt: 'Первый кадр проекта «Рекламные баннеры для психолога»' },
-          { src: 'projects/graphics/psychologist/warm.jpg', alt: 'Розовый баннер «Тёплая женственность»' },
-          { src: 'projects/graphics/psychologist/fresh.jpg', alt: 'Светлый баннер «Современная свежесть»' },
+          { src: 'projects--graphics--psychologist--cover.png', alt: 'Первый кадр проекта «Рекламные баннеры для психолога»' },
+          { src: 'projects--graphics--psychologist--warm.jpg', alt: 'Розовый баннер «Тёплая женственность»' },
+          { src: 'projects--graphics--psychologist--fresh.jpg', alt: 'Светлый баннер «Современная свежесть»' },
         ],
       },
       {
@@ -93,8 +93,8 @@ export const graphicCategories = [
         solution: 'Разработала динамичную композицию с неоновыми акцентами, контрастной типографикой и чёткой визуальной иерархией.',
         outcome: 'Рекламный креатив с акцентом на ключевых преимуществах марафона.',
         slides: [
-          { src: 'projects/graphics/fitness/cover.png', alt: 'Первый кадр проекта «Лёгкость тела»' },
-          { src: 'projects/graphics/fitness/banner.jpg', alt: 'Рекламный баннер фитнес-марафона «Лёгкость тела»' },
+          { src: 'projects--graphics--fitness--cover.png', alt: 'Первый кадр проекта «Лёгкость тела»' },
+          { src: 'projects--graphics--fitness--banner.jpg', alt: 'Рекламный баннер фитнес-марафона «Лёгкость тела»' },
         ],
       },
     ],
