@@ -120,6 +120,8 @@ function renderSlide() {
   frame.className = 'graphics-frame';
   if (slide.src) {
     const image = document.createElement('img');
+    image.loading = 'lazy';
+    image.decoding = 'async';
     image.src = slide.src;
     image.alt = slide.alt ?? '';
     frame.type = 'button';

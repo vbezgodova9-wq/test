@@ -103,6 +103,10 @@ for (const project of projects) {
   tags.setAttribute('aria-hidden', 'true');
   for (const tag of project.tags) tags.append(element('span', '', tag));
   const coverImage = project.cover || project.theme !== 'diagimo' ? media(project.cover) : element('span', 'cover-wordmark', project.title);
+  if (coverImage instanceof HTMLImageElement) {
+    coverImage.loading = 'lazy';
+    coverImage.decoding = 'async';
+  }
   cover.append(coverImage);
   if (project.theme === 'alpine' && project.cover) {
     const grass = coverImage.cloneNode();
