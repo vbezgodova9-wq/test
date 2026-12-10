@@ -110,6 +110,7 @@ function renderSlide() {
   const slide = slides[slideIndex];
   slider.hidden = slides.length < 2;
   stage.hidden = !slide;
+  stage.style.aspectRatio = slide?.aspectRatio ?? '';
   slideButtons.forEach(button => { button.disabled = slides.length < 2; });
   if (!slide) {
     stage.replaceChildren();
@@ -120,6 +121,8 @@ function renderSlide() {
   frame.className = 'graphics-frame';
   if (slide.src) {
     const image = document.createElement('img');
+    image.loading = 'lazy';
+    image.decoding = 'async';
     image.src = slide.src;
     image.alt = slide.alt ?? '';
     frame.type = 'button';
