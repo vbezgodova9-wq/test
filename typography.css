@@ -1,0 +1,170 @@
+/* Shared typography roles and section spacing. */
+:root {
+  --type-h1-family: var(--display);
+  --type-h1-size: clamp(2.625rem, 6.7vw, 6.25rem);
+  --type-h1-weight: 400;
+  --type-h1-line: 1;
+  --type-h1-tracking: -.018em;
+
+  --type-h2-family: var(--display);
+  --type-h2-size: clamp(1.875rem, 6.25vw, 5.875rem);
+  --type-h2-weight: 400;
+  --type-h2-line: 1;
+  --type-h2-tracking: -.025em;
+
+  --type-h3-family: var(--display);
+  --type-h3-size: clamp(1.375rem, 2.175vw, 2.03125rem);
+  --type-h3-weight: 400;
+  --type-h3-line: 1.12;
+  --type-h3-tracking: 0;
+
+  --type-body-large-family: var(--mono);
+  --type-body-large-size: clamp(1.125rem, 1.65vw, 1.375rem);
+  --type-body-large-weight: 500;
+  --type-body-large-line: 1.5;
+  --type-body-large-tracking: 0;
+
+  --type-body-regular-family: var(--mono);
+  --type-body-regular-size: clamp(1rem, 1.392vw, 1.3rem);
+  --type-body-regular-weight: 500;
+  --type-body-regular-line: 1.47;
+  --type-body-regular-tracking: 0;
+
+  --type-body-small-family: var(--mono);
+  --type-body-small-size: clamp(.75rem, 1.1vw, .9375rem);
+  --type-body-small-weight: 500;
+  --type-body-small-line: 1.4;
+  --type-body-small-tracking: 0;
+
+  --type-button-family: var(--mono);
+  --type-button-size: clamp(.875rem, 1.18vw, 1.0625rem);
+  --type-button-weight: 500;
+  --type-button-line: 1.2;
+  --type-button-tracking: 0;
+}
+
+.portfolio-type h1 {
+  font-family: var(--type-h1-family);
+  font-size: var(--type-h1-size);
+  font-weight: var(--type-h1-weight);
+  line-height: var(--type-h1-line);
+  letter-spacing: var(--type-h1-tracking);
+}
+
+.portfolio-type main section h2 {
+  font-family: var(--type-h2-family);
+  font-size: var(--type-h2-size);
+  font-weight: var(--type-h2-weight);
+  line-height: var(--type-h2-line);
+  letter-spacing: var(--type-h2-tracking);
+}
+
+.portfolio-type h3,
+.portfolio-type .graphics-details h4,
+.portfolio-type .review-category,
+.portfolio-type .panel h2,
+.portfolio-type .footer-invitation,
+.portfolio-type .graphics-results strong {
+  font-family: var(--type-h3-family);
+  font-size: var(--type-h3-size);
+  font-weight: var(--type-h3-weight);
+  line-height: var(--type-h3-line);
+  letter-spacing: var(--type-h3-tracking);
+}
+
+.portfolio-type .meta,
+.portfolio-type .faq-intro,
+.portfolio-type .personal-note {
+  font-family: var(--type-body-large-family);
+  font-size: var(--type-body-large-size);
+  font-weight: var(--type-body-large-weight);
+  line-height: var(--type-body-large-line);
+  letter-spacing: var(--type-body-large-tracking);
+}
+
+.portfolio-type,
+.portfolio-type .project p,
+.portfolio-type .job p,
+.portfolio-type .job-header,
+.portfolio-type .case p,
+.portfolio-type .faq-consult p,
+.portfolio-type .graphics-details p,
+.portfolio-type .graphics-empty,
+.portfolio-type .review-quote,
+.portfolio-type .job-statistic {
+  font-family: var(--type-body-regular-family);
+  font-size: var(--type-body-regular-size);
+  font-weight: var(--type-body-regular-weight);
+  line-height: var(--type-body-regular-line);
+  letter-spacing: var(--type-body-regular-tracking);
+}
+
+.portfolio-type .brand,
+.portfolio-type .pill,
+.portfolio-type .hint,
+.portfolio-type .tags,
+.portfolio-type .frame figcaption,
+.portfolio-type .footer-topics,
+.portfolio-type .footer-copyright,
+.portfolio-type .contact-status,
+.portfolio-type .review-author,
+.portfolio-type .review-count,
+.portfolio-type .graphics-bar,
+.portfolio-type .graphics-placeholder span,
+.portfolio-type .graphics-project-heading p,
+.portfolio-type .graphics-results span,
+.portfolio-type .teaching-placeholder {
+  font-family: var(--type-body-small-family);
+  font-size: var(--type-body-small-size);
+  font-weight: var(--type-body-small-weight);
+  line-height: var(--type-body-small-line);
+  letter-spacing: var(--type-body-small-tracking);
+}
+
+.portfolio-type .top [data-cv],
+.portfolio-type .case-cta,
+.portfolio-type .cv,
+.portfolio-type .footer-links > *,
+.portfolio-type .contact-links > *,
+.portfolio-type .case-links > *,
+.portfolio-type .graphics-tabs button,
+.portfolio-type .graphics-client a,
+.portfolio-type .review-topics button,
+.portfolio-type .review-details summary,
+.portfolio-type .review-source,
+.portfolio-type .teaching-list button,
+.portfolio-type .faq-card summary,
+.portfolio-type .faq-tabs button,
+.portfolio-type .faq-consult button {
+  font-family: var(--type-button-family);
+  font-size: var(--type-button-size);
+  font-weight: var(--type-button-weight);
+  line-height: var(--type-button-line);
+  letter-spacing: var(--type-button-tracking);
+}
+
+.portfolio-type .job .job-statistic { font-weight: 600; }
+.portfolio-type .meta { flex-wrap: wrap; row-gap: 4px; }
+.portfolio-type h1 { overflow-wrap: anywhere; }
+
+.portfolio-type .job-header { flex-wrap: wrap; column-gap: 12px; row-gap: 4px; }
+
+.portfolio-type main { --section-gap: calc(163.8 * var(--unit)); }
+@media (max-width: 959px) {
+  .portfolio-type main { --section-gap: 132.6px; }
+}
+@media (max-width: 479px) {
+  .portfolio-type main { --section-gap: 99.84px; }
+}
+
+
+.portfolio-type .faq-card summary,
+.portfolio-type .faq-tabs button { font-size: var(--type-body-regular-size); }
+
+.portfolio-type .faq-answer {
+  font-family: var(--type-body-regular-family);
+  font-size: var(--type-button-size);
+  font-weight: 400;
+  line-height: var(--type-body-regular-line);
+  letter-spacing: var(--type-body-regular-tracking);
+}

@@ -55,3 +55,11 @@
     to { transform: rotate(-13deg) rotate3d(.24, .38, 1, 1turn); }
   }
 }
+
+@media (max-width: 700px) {
+  .study-objects {
+    left: 12%;
+    width: 20%;
+    z-index: 1;
+  }
+}

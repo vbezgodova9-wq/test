@@ -36,7 +36,7 @@ h1 strong{color:var(--accent)}
 .round{position:relative;z-index:1;margin-top:calc(32 * var(--unit));border-radius:50%;width:calc(84 * var(--unit));aspect-ratio:1;background:var(--white);color:#141414;font:400 calc(43 * var(--unit))/1 Arial;transition:background .3s,transform .3s;animation:fade .5s .4s both}
 .round:hover{background:var(--accent);transform:rotate(12deg)}
 .hint{display:none;margin-top:12px;font-size:14px}
-.projects h2,.experience>h2,.personal>h2,.graphics h2{text-align:center;text-transform:uppercase;font-size:calc(72 * var(--unit));line-height:1;letter-spacing:-.025em;padding-top:calc(21 * var(--unit));margin-bottom:calc(36 * var(--unit))}
+.projects h2,.experience>h2,.personal>h2,.graphics h2,.teaching-section h2,.faq h2{text-align:center;text-transform:uppercase;font-size:calc(72 * var(--unit));line-height:1;letter-spacing:-.025em;padding-top:calc(21 * var(--unit));margin-bottom:calc(36 * var(--unit))}
 .projects{padding-top:0}
 .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:calc(13 * var(--unit));row-gap:calc(36 * var(--unit))}
 .project{min-height:calc(551 * var(--unit))}
@@ -73,8 +73,11 @@ h1 strong{color:var(--accent)}
 .tags span{white-space:nowrap;background:#14141450;border:1px solid #fff3;backdrop-filter:blur(10px);padding:calc(7 * var(--unit)) calc(13 * var(--unit));border-radius:100px}
 .case-cta{position:absolute;left:4.5%;bottom:5.7%;display:grid;place-items:center;min-width:33%;min-height:13.3%;border-radius:100px;padding:0 12px;background:white;color:#111;font-size:calc(16 * var(--unit));transition:background .3s,color .3s}
 .cover:hover .case-cta{background:var(--accent)}
-.project h3{margin-top:calc(16 * var(--unit));font-size:calc(25 * var(--unit));line-height:1.12}
-.project p{margin-top:calc(10 * var(--unit));font-size:calc(16 * var(--unit));line-height:1.47;color:#828282}
+.project h3,.faq-card summary{font-family:var(--display);font-weight:400;line-height:1.12}
+.project h3,.faq-card summary,.faq-tabs button{font-size:calc(25 * var(--unit))}
+.project h3{margin-top:calc(16 * var(--unit))}
+.project p,.faq-answer{font:500 calc(16 * var(--unit))/1.47 var(--mono)}
+.project p{margin-top:calc(10 * var(--unit));color:#828282}
 .conference{--theme:#30361e;--screen:#a5c43c;--angle:-9deg}
 .mail{--theme:#34204a;--screen:#9a73b5;--angle:-9deg}
 .studio{--theme:#302927;--screen:#d7d4ca;--angle:22deg}
@@ -87,9 +90,9 @@ h1 strong{color:var(--accent)}
 .device::before,.device::after{content:"";position:absolute}
 .device::before{inset:28% 8% 48%;border-radius:5px;background:linear-gradient(100deg,#ffffff65 65%,transparent 65%) 0 0/100% 35% no-repeat,linear-gradient(100deg,#ffffff45 45%,transparent 45%) 0 75%/100% 32% no-repeat}
 .device::after{inset:58% 8% 8%;border-radius:4px;background:repeating-linear-gradient(90deg,#ffffff43 0 21%,transparent 21% 26%)}
-.experience{padding-top:calc(133 * var(--unit))}
-.experience-body{position:relative;min-height:calc(1029 * var(--unit));padding-bottom:calc(130 * var(--unit))}
-.jobs,.cv{width:min(77%,1240px);margin-inline:auto}
+
+.experience-body{position:relative}
+.jobs,.cv,.faq-body{width:min(77%,1240px);margin-inline:auto}
 .jobs{position:relative;z-index:1;display:grid;gap:calc(24 * var(--unit))}
 .job{border:1px solid #191919;background:#0d0d0de0;border-radius:calc(25 * var(--unit));padding:calc(54 * var(--unit));min-height:calc(246 * var(--unit))}
 .job:first-child{min-height:calc(270 * var(--unit))}
@@ -126,7 +129,7 @@ h1 strong{color:var(--accent)}
 .frame{width:calc(370 * var(--unit));aspect-ratio:1;position:relative;overflow:hidden;border-radius:calc(20 * var(--unit));background:#182729}
 .frame video{display:block;width:100%;height:100%;object-fit:cover}
 .frame figcaption{position:absolute;top:12px;right:12px;padding:8px 13px;border-radius:30px;background:#0007;backdrop-filter:blur(9px);font-size:calc(14 * var(--unit))}
-.personal-note{text-align:center;padding-inline:max(0px,calc((100% - 900px) / 2));margin:calc(36 * var(--unit)) 12px calc(133 * var(--unit));font-size:calc(21 * var(--unit))}
+.personal-note{text-align:center;padding-inline:max(0px,calc((100% - 900px) / 2));margin:calc(36 * var(--unit)) 12px 0;font-size:calc(21 * var(--unit))}
 .footer-inner{text-align:center;padding:0 0 clamp(28px,5vw,64px)}
 .footer-invitation{margin:0 auto 18px;font:400 clamp(24px,4.2vw,52px)/1.15 var(--display);text-wrap:balance}
 .footer-topics{margin:0 0 clamp(16px,3vw,32px);color:#aaa;font-size:clamp(12px,2.1vw,25px);text-wrap:balance}
@@ -218,13 +221,12 @@ h1 strong{color:var(--accent)}
   .intro{top:clamp(470px,74vw,620px)}
   h1{font-size:clamp(43px,8.5vw,71px)}
   .hint{display:block}
-  .projects h2,.experience>h2,.personal>h2,.graphics h2{font-size:clamp(34px,7vw,63px);padding-top:6px;margin-bottom:24px}
+  .projects h2,.experience>h2,.personal>h2,.graphics h2,.teaching-section h2,.faq h2{font-size:clamp(34px,7vw,63px);padding-top:6px;margin-bottom:24px}
   .project-grid{grid-template-columns:1fr;gap:27px}
   .project{min-height:0;padding-bottom:12px}
   .cover{aspect-ratio:1.42}
-  .experience{padding-top:105px}
-  .experience-body{min-height:0;padding-bottom:110px}
-  .jobs,.cv{width:calc(100% - 32px)}
+
+  .jobs,.cv,.faq-body{width:calc(100% - 32px)}
   .job,.job:first-child{min-height:0;padding:27px}
   .key{width:130px}
   .frame{width:280px}
@@ -246,7 +248,7 @@ h1 strong{color:var(--accent)}
   h1{font-size:12.5vw;margin-top:2.5vw}
   .round{margin-top:4.7vw;width:15.28vw;font-size:8.9vw}
   .hint{font-size:12px}
-  .projects h2,.experience>h2,.personal>h2,.graphics h2{font-size:8.7vw;margin-bottom:20px}
+  .projects h2,.experience>h2,.personal>h2,.graphics h2,.teaching-section h2,.faq h2{font-size:8.7vw;margin-bottom:20px}
   .project-grid{gap:4.16vw}
   .project:nth-child(odd){min-height:103.3vw}
   .project:nth-child(even){min-height:94.5vw}
@@ -254,11 +256,13 @@ h1 strong{color:var(--accent)}
   .tags{font-size:9px}
   .tags span{padding:5px 8px}
   .case-cta{font-size:12px}
-  .project h3{font-size:21px;margin-top:12px}
-  .project p,.job p{font-size:13px;margin-top:7px}
-  .experience{padding-top:85px}
+  .project h3,.faq-card summary,.faq-tabs button{font-size:21px}
+  .project h3{margin-top:12px}
+  .project p,.job p,.faq-answer{font-size:13px}
+  .project p,.job p{margin-top:7px}
+
   .experience-body{padding-bottom:88px}
-  .jobs,.cv{width:calc(100% - 24px)}
+  .jobs,.cv,.faq-body{width:calc(100% - 24px)}
   .jobs{gap:12px}
   .job,.job:first-child{padding:20px 16px;border-radius:18px}
   .job-header{font-size:11px;line-height:1.5;align-items:start}
@@ -267,7 +271,7 @@ h1 strong{color:var(--accent)}
   #strengths br{display:none}
   .frame{width:230px;border-radius:14px}
   .frame figcaption{font-size:11px}
-  .personal-note{font-size:14px;margin:25px 12px 85px}
+  .personal-note{font-size:14px;margin:25px 12px 0}
   .footer-links{gap:8px}
   .footer-links>*{height:88px;border-radius:14px;font-size:14px}
   .contact{top:16px;right:12px;width:calc(100% - 24px);padding:23px}
@@ -297,7 +301,6 @@ h1 strong{color:var(--accent)}
 .contact-status:empty{display:none}
 
 /* Reviews */
-.reviews{margin-bottom:clamp(90px,11vw,155px)}
 .reviews h2{text-align:center;text-transform:uppercase;font-size:calc(72 * var(--unit));line-height:1;letter-spacing:-.018em;padding-top:24px;margin-bottom:36px}
 .review-layout{display:grid;grid-template-columns:minmax(155px,1fr) minmax(0,3fr);gap:14px}
 .review-topics{display:flex;flex-direction:column;gap:6px;min-width:0}
@@ -354,3 +357,13 @@ h1 strong{color:var(--accent)}
 .case[data-theme="diagimo"] .gallery:has(video){aspect-ratio:1280/744}
 .case[data-theme="diagimo"] .gallery:has(video) .case-media{padding:0}
 .case[data-theme="diagimo"] .case-media video{border-radius:0}
+
+main { --section-gap: calc(105 * var(--unit)); }
+main > :is(.graphics, .experience, .teaching-section, .reviews, .personal, .faq, #footer) {
+  margin-block-start: var(--section-gap);
+}
+:is(.graphics, .experience, .teaching-section, .reviews, .personal, .faq) h2:first-child {
+  padding-block-start: 0;
+}
+@media (max-width: 959px) { main { --section-gap: 85px; } }
+@media (max-width: 479px) { main { --section-gap: 64px; } }

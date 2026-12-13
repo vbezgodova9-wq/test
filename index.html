@@ -19,10 +19,15 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="graphics.css">
   <link rel="stylesheet" href="study.css">
+  <link rel="stylesheet" href="teaching.css">
+  <script type="module" src="teaching.js"></script>
   <script type="module" src="app.js"></script>
   <script type="module" src="graphics.js"></script>
+  <link rel="stylesheet" href="faq.css">
+  <script type="module" src="faq.js"></script>
+  <link rel="stylesheet" href="typography.css">
 </head>
-<body>
+<body class="portfolio-type">
   <main>
     <section class="hero" aria-labelledby="name">
       <header class="top wrap">
@@ -129,6 +134,31 @@
         <a class="cv reveal" data-cv>Скачать CV</a>
       </div>
     </section>
+    <section class="teaching-section wrap" id="teaching-in-frame" aria-labelledby="teaching-title">
+      <div class="teaching-sticky">
+        <h2 class="reveal" id="teaching-title">Преподавание в кадре</h2>
+        <div class="teaching-grid reveal">
+          <div class="teaching-timeline">
+            <span class="teaching-indicator" aria-hidden="true"></span>
+            <ul class="teaching-list" aria-label="Видео о преподавании">
+              <li><button type="button" data-video="teaching--talk-1.mp4" aria-pressed="false" aria-controls="teaching-player">Выступления</button></li>
+              <li><button type="button" data-video="teaching--lesson.mp4" aria-pressed="true" aria-controls="teaching-player">Фрагменты занятий</button></li>
+              <li><button type="button" data-video="teaching--creative-1.mp4" aria-pressed="false" aria-controls="teaching-player">Творческий процесс</button></li>
+              <li><button type="button" data-video="teaching--practice-1.mp4" aria-pressed="false" aria-controls="teaching-player">Работа с учениками</button></li>
+              <li><button type="button" data-video="teaching--feedback-1.mp4" aria-pressed="false" aria-controls="teaching-player">Видеоотзывы</button></li>
+              <li><button type="button" data-video="teaching--talk-2.mp4" aria-pressed="false" aria-controls="teaching-player">Выступление за столом</button></li>
+              <li><button type="button" data-video="teaching--lesson-2.mp4" aria-pressed="false" aria-controls="teaching-player">Занятие в аудитории</button></li>
+              <li><button type="button" data-video="teaching--creative-2.mp4" aria-pressed="false" aria-controls="teaching-player">Разбор работы с клиентами</button></li>
+              <li><button type="button" data-video="teaching--feedback-2.mp4" aria-pressed="false" aria-controls="teaching-player">Отзыв ученицы</button></li>
+            </ul>
+          </div>
+          <div class="teaching-preview" id="teaching-player">
+            <video src="teaching--lesson.mp4" poster="teaching--lesson.webp" controls muted playsinline preload="none" aria-label="Фрагменты занятий"></video>
+            <p class="teaching-placeholder" role="status" hidden>Фрагменты занятий · Видео скоро</p>
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="reviews wrap" aria-labelledby="reviews-title">
       <h2 id="reviews-title" class="reveal">Отзывы</h2>
       <div id="reviews" class="reveal">
@@ -142,6 +172,102 @@
       <h2 id="strengths" class="reveal wrap">ВИДЕТЬ ВОЗМОЖНОСТИ ТАМ, <br>ГДЕ ДРУГИЕ ВИДЯТ ГРАНИЦЫ</h2>
       <div class="filmstrip" id="filmstrip"></div>
       <p class="personal-note">Любознательность, открытость миру и желание развиваться — мои принципы как в профессии, так и в жизни.</p>
+    </section>
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <h2 class="wrap" id="faq-title">Часто задаваемые вопросы</h2>
+      <p class="faq-intro wrap">Всё, что важно знать перед началом сотрудничества.</p>
+      <div class="faq-body">
+        <div class="faq-tabs" role="tablist" aria-label="Категории вопросов" hidden>
+          <button type="button" role="tab" id="faq-tab-clients" aria-controls="faq-clients" aria-selected="true" tabindex="0">Заказчикам</button>
+          <button type="button" role="tab" id="faq-tab-students" aria-controls="faq-students" aria-selected="false" tabindex="-1">Ученикам и родителям</button>
+        </div>
+        <div id="faq-clients" class="faq-panel" role="tabpanel" aria-labelledby="faq-tab-clients">
+          <h3 class="faq-fallback">Заказчикам</h3>
+          <details class="faq-card" name="faq-clients-questions">
+            <summary>С какими проектами вы работаете?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Работаю в двух направлениях:</p><ul><li>Веб-дизайн: лендинги, корпоративные сайты, интернет-магазины.</li><li>Графический дизайн: презентации, баннеры, инфографика, гайды и чек-листы.</li></ul><p>Разрабатываю индивидуальные визуальные решения с учётом задач бизнеса, целевой аудитории и особенностей бренда.</p></div>
+          </details>
+          <details class="faq-card" name="faq-clients-questions">
+            <summary>Из чего складывается стоимость проекта?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Стоимость зависит от объёма работы, количества страниц или экранов, сложности визуальной концепции, функциональности, необходимости разработки, анимаций и сроков реализации.</p><p>Также учитывается наличие готовых текстов, фотографий и фирменного стиля. После знакомства с задачей формируется индивидуальное предложение с перечнем работ и стоимостью.</p></div>
+          </details>
+          <details class="faq-card" name="faq-clients-questions">
+            <summary>Сколько времени занимает разработка сайта?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Сроки определяются индивидуально после знакомства с проектом и зависят от объёма работы, сложности реализации и скорости согласования этапов.</p></div>
+          </details>
+          <details class="faq-card" name="faq-clients-questions">
+            <summary>Что необходимо для начала работы?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Достаточно рассказать о своём проекте, целях и пожеланиях. На первом этапе мы заполняем бриф, обсуждаем детали и определяем направление работы. Наличие готового технического задания необязательно.</p></div>
+          </details>
+          <details class="faq-card" name="faq-clients-questions">
+            <summary>Можно ли заказать только дизайн без разработки?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Да. Можно заказать как отдельную разработку дизайн-макетов, так и создание сайта под ключ — от проектирования до публикации.</p></div>
+          </details>
+          <details class="faq-card" name="faq-clients-questions">
+            <summary>Как происходит оплата?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Оплата осуществляется поэтапно. Стоимость, объём работ и условия сотрудничества согласовываются до начала реализации проекта.</p></div>
+          </details>
+          <details class="faq-card" name="faq-clients-questions">
+            <summary>Что, если мне не понравится дизайн?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Работа строится на последовательном согласовании этапов. Перед разработкой полного дизайн-проекта мы определяем визуальное направление, обсуждаем референсы и утверждаем концепцию.</p></div>
+          </details>
+          <details class="faq-card" name="faq-clients-questions">
+            <summary>Можно ли вносить правки в процессе работы?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Да, правки являются частью рабочего процесса. Изменения в рамках согласованной задачи учитываются, а дополнительные работы обсуждаются отдельно.</p></div>
+          </details>
+          <details class="faq-card" name="faq-clients-questions">
+            <summary>Что оплачивается отдельно?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Домен, хостинг, платные сервисы, лицензии и дополнительные работы, не предусмотренные первоначальным объёмом проекта. Все расходы согласовываются заранее.</p></div>
+          </details>
+          <details class="faq-card" name="faq-clients-questions">
+            <summary>Что я получу после завершения проекта?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>В зависимости от выбранной услуги — готовый дизайн-макет, графические материалы или опубликованный сайт с необходимыми доступами и исходными файлами согласно условиям сотрудничества.</p></div>
+          </details>
+          <details class="faq-card" name="faq-clients-questions">
+            <summary>Предоставляете ли вы поддержку после запуска сайта?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>При необходимости можно договориться о дальнейшем сопровождении, обновлении контента, доработке дизайна и расширении функциональности сайта.</p></div>
+          </details>
+          <div class="faq-consult">
+            <img src="study-star.webp" alt="" width="68" height="68" loading="lazy">
+            <div>
+              <h3>От идеи к реализации</h3>
+              <p>Даже если у вас пока только идея, на бесплатной консультации обсудим её потенциал, определим задачи проекта, рассмотрим возможные решения и сформируем дальнейший план действий.</p>
+            </div>
+            <button type="button" aria-haspopup="dialog" data-contact>Бесплатная консультация</button>
+          </div>
+        </div>
+        <div id="faq-students" class="faq-panel" role="tabpanel" aria-labelledby="faq-tab-students">
+          <h3 class="faq-fallback">Ученикам и родителям</h3>
+          <details class="faq-card" name="faq-students-questions">
+            <summary>Для какого возраста подходит обучение?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Программа обучения адаптируется под возраст, интересы, уровень подготовки и индивидуальные особенности ученика. Занятия подходят детям, подросткам и взрослым.</p></div>
+          </details>
+          <details class="faq-card" name="faq-students-questions">
+            <summary>Можно ли начать обучение с нуля?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Да, предварительный опыт в дизайне и художественная подготовка не требуются. Начинаем с базовых принципов и постепенно переходим к созданию самостоятельных проектов.</p></div>
+          </details>
+          <details class="faq-card" name="faq-students-questions">
+            <summary>Как проходят занятия?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Обучение строится на сочетании теории, практики и творческих заданий. Особое внимание уделяю индивидуальному подходу, развитию дизайнерского мышления, самостоятельности и регулярной обратной связи.</p></div>
+          </details>
+          <details class="faq-card" name="faq-students-questions">
+            <summary>Чему научится ученик в процессе обучения?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Ученик освоит современные инструменты дизайна, включая Figma и искусственный интеллект, изучит композицию, цвет и типографику, разовьёт насмотренность и научится воплощать собственные идеи в реальные проекты.</p></div>
+          </details>
+          <details class="faq-card" name="faq-students-questions">
+            <summary>Как отслеживается прогресс ученика?<span aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Через практические задания, анализ выполненных работ и регулярную обратную связь. В процессе обучения ученик постепенно формирует собственное портфолио, которое отражает его навыки и творческий рост.</p></div>
+          </details>
+          <div class="faq-consult">
+            <img src="study-star.webp" alt="" width="68" height="68" loading="lazy">
+            <div>
+              <h3>Давайте начнём со знакомства</h3>
+              <p>На бесплатной консультации в лёгкой и непринуждённой атмосфере обсудим интересы, цели и пожелания, определим направление и подберём комфортный формат обучения.</p>
+            </div>
+            <button type="button" aria-haspopup="dialog" data-contact>Бесплатная консультация</button>
+          </div>
+        </div>
+      </div>
     </section>
     <footer id="footer">
       <div class="wrap footer-inner">
