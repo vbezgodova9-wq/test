@@ -13,8 +13,8 @@ export const graphicCategories = [
           { value: '4,92%', label: 'кликабельность карточки (CTR, по данным клиента)' },
         ],
         slides: [
-          ['overview', 'Общий вид кейса: все шесть вариаций и итоговый макет'],
-        ].map(([file, alt]) => ({ src: 'projects--graphics--sportswear--' + file + '.webp', alt })),
+          { src: 'projects--graphics--sportswear--overview.webp', alt: 'Общий вид кейса: все шесть вариаций и итоговый макет' },
+        ],
       },
       {
         title: 'Инфографика для Ozon',
