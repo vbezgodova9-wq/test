@@ -73,7 +73,6 @@
 }
 
 .portfolio-type .meta,
-.portfolio-type .faq-intro,
 .portfolio-type .personal-note {
   font-family: var(--type-body-large-family);
   font-size: var(--type-body-large-size);
@@ -87,7 +86,6 @@
 .portfolio-type .job p,
 .portfolio-type .job-header,
 .portfolio-type .case p,
-.portfolio-type .faq-consult p,
 .portfolio-type .graphics-details p,
 .portfolio-type .graphics-empty,
 .portfolio-type .review-quote,
@@ -132,10 +130,7 @@
 .portfolio-type .review-topics button,
 .portfolio-type .review-details summary,
 .portfolio-type .review-source,
-.portfolio-type .teaching-list button,
-.portfolio-type .faq-card summary,
-.portfolio-type .faq-tabs button,
-.portfolio-type .faq-consult button {
+.portfolio-type .teaching-list button {
   font-family: var(--type-button-family);
   font-size: var(--type-button-size);
   font-weight: var(--type-button-weight);
@@ -155,16 +150,4 @@
 }
 @media (max-width: 479px) {
   .portfolio-type main { --section-gap: 99.84px; }
-}
-
-
-.portfolio-type .faq-card summary,
-.portfolio-type .faq-tabs button { font-size: var(--type-body-regular-size); }
-
-.portfolio-type .faq-answer {
-  font-family: var(--type-body-regular-family);
-  font-size: var(--type-button-size);
-  font-weight: 400;
-  line-height: var(--type-body-regular-line);
-  letter-spacing: var(--type-body-regular-tracking);
 }

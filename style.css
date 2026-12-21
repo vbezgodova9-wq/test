@@ -36,7 +36,7 @@ h1 strong{color:var(--accent)}
 .round{position:relative;z-index:1;margin-top:calc(32 * var(--unit));border-radius:50%;width:calc(84 * var(--unit));aspect-ratio:1;background:var(--white);color:#141414;font:400 calc(43 * var(--unit))/1 Arial;transition:background .3s,transform .3s;animation:fade .5s .4s both}
 .round:hover{background:var(--accent);transform:rotate(12deg)}
 .hint{display:none;margin-top:12px;font-size:14px}
-.projects h2,.experience>h2,.personal>h2,.graphics h2,.teaching-section h2,.faq h2{text-align:center;text-transform:uppercase;font-size:calc(72 * var(--unit));line-height:1;letter-spacing:-.025em;padding-top:calc(21 * var(--unit));margin-bottom:calc(36 * var(--unit))}
+.projects h2,.experience>h2,.personal>h2,.graphics h2,.teaching-section h2{text-align:center;text-transform:uppercase;font-size:calc(72 * var(--unit));line-height:1;letter-spacing:-.025em;padding-top:calc(21 * var(--unit));margin-bottom:calc(36 * var(--unit))}
 .projects{padding-top:0}
 .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:calc(13 * var(--unit));row-gap:calc(36 * var(--unit))}
 .project{min-height:calc(551 * var(--unit))}
@@ -60,7 +60,6 @@ h1 strong{color:var(--accent)}
   background:#14141494;
   backdrop-filter:blur(10px) brightness(.76);
 }
-.cover.decor{background:#15110c}
 .cover.decor img{object-fit:cover}
 .cover.decor:hover img{scale:1;filter:none}
 .cover.decor img{transition:transform .65s cubic-bezier(.2,.7,.2,1)}
@@ -73,10 +72,10 @@ h1 strong{color:var(--accent)}
 .tags span{white-space:nowrap;background:#14141450;border:1px solid #fff3;backdrop-filter:blur(10px);padding:calc(7 * var(--unit)) calc(13 * var(--unit));border-radius:100px}
 .case-cta{position:absolute;left:4.5%;bottom:5.7%;display:grid;place-items:center;min-width:33%;min-height:13.3%;border-radius:100px;padding:0 12px;background:white;color:#111;font-size:calc(16 * var(--unit));transition:background .3s,color .3s}
 .cover:hover .case-cta{background:var(--accent)}
-.project h3,.faq-card summary{font-family:var(--display);font-weight:400;line-height:1.12}
-.project h3,.faq-card summary,.faq-tabs button{font-size:calc(25 * var(--unit))}
+.project h3{font-family:var(--display);font-weight:400;line-height:1.12}
+.project h3{font-size:calc(25 * var(--unit))}
 .project h3{margin-top:calc(16 * var(--unit))}
-.project p,.faq-answer{font:500 calc(16 * var(--unit))/1.47 var(--mono)}
+.project p{font:500 calc(16 * var(--unit))/1.47 var(--mono)}
 .project p{margin-top:calc(10 * var(--unit));color:#828282}
 .conference{--theme:#30361e;--screen:#a5c43c;--angle:-9deg}
 .mail{--theme:#34204a;--screen:#9a73b5;--angle:-9deg}
@@ -92,7 +91,7 @@ h1 strong{color:var(--accent)}
 .device::after{inset:58% 8% 8%;border-radius:4px;background:repeating-linear-gradient(90deg,#ffffff43 0 21%,transparent 21% 26%)}
 
 .experience-body{position:relative}
-.jobs,.cv,.faq-body{width:min(77%,1240px);margin-inline:auto}
+.jobs,.cv{width:min(77%,1240px);margin-inline:auto}
 .jobs{position:relative;z-index:1;display:grid;gap:calc(24 * var(--unit))}
 .job{border:1px solid #191919;background:#0d0d0de0;border-radius:calc(25 * var(--unit));padding:calc(54 * var(--unit));min-height:calc(246 * var(--unit))}
 .job:first-child{min-height:calc(270 * var(--unit))}
@@ -173,24 +172,17 @@ h1 strong{color:var(--accent)}
 .gallery-photos .case-media img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;border-radius:12px}
 .case[data-theme="dai-lapu"] .gallery{background:#695169}
 .cover.dai-lapu img{object-position:center 56%}
-.case:has(.case-media.decor){
-  background:#161411;
-  background-image:
-    radial-gradient(ellipse at 75% 4%,#57432b26,transparent 58%),
-    repeating-linear-gradient(124deg,#ffffff05 0,transparent 1px 5px);
-  outline:none;
+.cover.decor,.case[data-theme="decor"],.case[data-theme="decor"] .gallery{
+  background-color:#161411;
+  background-image:radial-gradient(ellipse at 68% 47%,#d0c8bb26,transparent 72%);
 }
+.case[data-theme="decor"]{outline:none}
 .case:has(.case-media.decor)::backdrop{background:#0009}
-.gallery-photos:has(.case-media.decor){
-  background:#151310;
-  background-image:
-    radial-gradient(ellipse at 50% 42%,#ffffff0d, #0005 85%),
-    url("projects--decor--stone.webp");
-  background-position:center;
-  background-size:cover;
-}
 .gallery-photos:has(.case-media.decor):focus-visible{outline-offset:-3px}
 .gallery-photos .case-media.decor{background:transparent}
+.gallery-photos .case-media.decor img[src$="checklist.webp"]{
+  clip-path:inset(2.6% 1.4% 1.5% 1.2% round 12px);
+}
 .gallery button{position:absolute;top:50%;translate:0 -50%;width:42px;height:42px;border-radius:50%;background:#0008;font:32px/1 Arial;opacity:0;transition:opacity .2s}
 .gallery:hover button,.gallery:focus-within button,.gallery-photos button{opacity:1}
 .previous{left:10px}
@@ -221,12 +213,12 @@ h1 strong{color:var(--accent)}
   .intro{top:clamp(470px,74vw,620px)}
   h1{font-size:clamp(43px,8.5vw,71px)}
   .hint{display:block}
-  .projects h2,.experience>h2,.personal>h2,.graphics h2,.teaching-section h2,.faq h2{font-size:clamp(34px,7vw,63px);padding-top:6px;margin-bottom:24px}
+  .projects h2,.experience>h2,.personal>h2,.graphics h2,.teaching-section h2{font-size:clamp(34px,7vw,63px);padding-top:6px;margin-bottom:24px}
   .project-grid{grid-template-columns:1fr;gap:27px}
   .project{min-height:0;padding-bottom:12px}
   .cover{aspect-ratio:1.42}
 
-  .jobs,.cv,.faq-body{width:calc(100% - 32px)}
+  .jobs,.cv{width:calc(100% - 32px)}
   .job,.job:first-child{min-height:0;padding:27px}
   .key{width:130px}
   .frame{width:280px}
@@ -248,7 +240,7 @@ h1 strong{color:var(--accent)}
   h1{font-size:12.5vw;margin-top:2.5vw}
   .round{margin-top:4.7vw;width:15.28vw;font-size:8.9vw}
   .hint{font-size:12px}
-  .projects h2,.experience>h2,.personal>h2,.graphics h2,.teaching-section h2,.faq h2{font-size:8.7vw;margin-bottom:20px}
+  .projects h2,.experience>h2,.personal>h2,.graphics h2,.teaching-section h2{font-size:8.7vw;margin-bottom:20px}
   .project-grid{gap:4.16vw}
   .project:nth-child(odd){min-height:103.3vw}
   .project:nth-child(even){min-height:94.5vw}
@@ -256,13 +248,12 @@ h1 strong{color:var(--accent)}
   .tags{font-size:9px}
   .tags span{padding:5px 8px}
   .case-cta{font-size:12px}
-  .project h3,.faq-card summary,.faq-tabs button{font-size:21px}
+  .project h3{font-size:21px}
   .project h3{margin-top:12px}
-  .project p,.job p,.faq-answer{font-size:13px}
+  .project p,.job p{font-size:13px}
   .project p,.job p{margin-top:7px}
 
-  .experience-body{padding-bottom:88px}
-  .jobs,.cv,.faq-body{width:calc(100% - 24px)}
+  .jobs,.cv{width:calc(100% - 24px)}
   .jobs{gap:12px}
   .job,.job:first-child{padding:20px 16px;border-radius:18px}
   .job-header{font-size:11px;line-height:1.5;align-items:start}
@@ -359,10 +350,10 @@ h1 strong{color:var(--accent)}
 .case[data-theme="diagimo"] .case-media video{border-radius:0}
 
 main { --section-gap: calc(105 * var(--unit)); }
-main > :is(.graphics, .experience, .teaching-section, .reviews, .personal, .faq, #footer) {
+main > :is(.graphics, .experience, .teaching-section, .reviews, .personal, #footer) {
   margin-block-start: var(--section-gap);
 }
-:is(.graphics, .experience, .teaching-section, .reviews, .personal, .faq) h2:first-child {
+:is(.graphics, .experience, .teaching-section, .reviews, .personal) h2:first-child {
   padding-block-start: 0;
 }
 @media (max-width: 959px) { main { --section-gap: 85px; } }

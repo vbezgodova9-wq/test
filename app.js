@@ -27,7 +27,8 @@ updatePortraitMotion();
 for (const node of document.querySelectorAll('[data-name]')) node.textContent = identity.name;
 for (const link of document.querySelectorAll('[data-cv]')) {
   link.href = identity.cv;
-  link.download = 'CV — Диана Безгодова.pdf';
+  link.target = '_blank';
+  link.rel = 'noopener';
 }
 
 const contact = select('#contact');
