@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Бриф — Диана Безгодова</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../typography.css">
+  <link rel="stylesheet" href="brief.css">
+  <script src="brief.js" defer></script>
+</head>
+<body class="portfolio-type brief-page">
+  <div class="brief-wrap">
+    <header class="brief-header">
+      <a href="../" class="brief-brand"><span aria-hidden="true">✦</span> DIANA®</a>
+      <a href="../#collaboration" id="choose-link" hidden>Все направления</a>
+    </header>
+    <main>
+      <noscript>Для заполнения формы включите JavaScript.</noscript>
+      <section class="brief-form-view" id="form-view" aria-labelledby="flow-title" hidden>
+        <div class="brief-panel">
+          <div class="brief-panel-header"><h1 id="flow-title"></h1></div>
+          <div class="brief-progress">
+            <div class="brief-progress-caption"><span id="step-counter"></span><span id="step-percentage" aria-hidden="true"></span></div>
+            <progress id="progress" aria-label="Прогресс заполнения"></progress>
+          </div>
+          <form id="form">
+            <div id="step-content"></div>
+            <div class="brief-trap" aria-hidden="true">
+              <label for="website">Website</label>
+              <input id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="brief-actions">
+              <button type="button" id="back">Назад</button>
+              <button type="submit" id="next"></button>
+            </div>
+            <p id="status" role="status"></p>
+          </form>
+          <div id="confirmation" hidden>
+            <h2 tabindex="-1">Заявка отправлена</h2>
+            <p>Спасибо! Я свяжусь с вами по указанным контактам.</p>
+            <a class="brief-primary" href="../#collaboration">Все направления</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+#footer .footer-stickers {
+  --sticker-offset: 1;
+  --sticker-size: clamp(30px, 10.7vw, 148px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding: clamp(20px, 3vw, 42px) 0 0;
+  overflow: hidden;
+}
+
+#footer .footer-stickers .sticker {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: var(--sticker-size);
+  margin-bottom: calc(var(--sticker-size) * -.22);
+  aspect-ratio: 1;
+  border: 0;
+  border-radius: 24%;
+  background: linear-gradient(145deg, #ded4f5, #9383bc);
+  box-shadow: inset 1px 2px 3px #ffffff66, inset -3px -5px 6px #0003, 3px 7px 10px #0005;
+  color: #51416e;
+  transform: rotate(var(--r)) translateY(calc(var(--y) * var(--sticker-offset)));
+  transition: transform .55s cubic-bezier(.2, .8, .3, 1.5);
+  cursor: pointer;
+}
+
+#footer .footer-stickers .sticker + .sticker {
+  margin-inline-start: calc(var(--sticker-size) * -.11);
+}
+
+#footer .footer-stickers .sticker:is(:hover, :focus-visible, :active) {
+  transform: translateY(calc(var(--sticker-size) * -.24)) rotate(0) scale(1.15);
+  z-index: 2;
+}
+
+#footer .footer-stickers svg {
+  width: 72%;
+  height: 72%;
+}
+
+#footer .footer-stickers .sticker.dark {
+  background: linear-gradient(145deg, #45414f, #24212c);
+  color: #ded1fa;
+}
+
+#footer .footer-stickers .sticker.blue {
+  background: linear-gradient(145deg, #a7b5ed, #6576b6);
+  border-radius: 50%;
+}
+
+#footer .footer-stickers .sticker.light {
+  background: linear-gradient(145deg, #f2edf9, #b9afd0);
+}
+
+@media (max-width: 600px) {
+  #footer .footer-stickers {
+    --sticker-offset: .45;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #footer .footer-stickers .sticker {
+    transition: none;
+  }
+}

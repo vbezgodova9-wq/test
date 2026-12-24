@@ -51,12 +51,21 @@
   letter-spacing: var(--type-h1-tracking);
 }
 
+.portfolio-type:not(.brief-page) main {
+  --type-h2-size: clamp(23px, 5.4vw, 76px);
+  --type-h2-line: 1.13;
+  --type-h2-tracking: .045em;
+}
+
 .portfolio-type main section h2 {
   font-family: var(--type-h2-family);
   font-size: var(--type-h2-size);
   font-weight: var(--type-h2-weight);
   line-height: var(--type-h2-line);
   letter-spacing: var(--type-h2-tracking);
+  text-align: center;
+  text-transform: uppercase;
+  text-wrap: balance;
 }
 
 .portfolio-type h3,
